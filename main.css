@@ -1,0 +1,58 @@
+:root {
+  --orange-main: #d95f02;
+  --orange-dark: #9a3412;
+  --orange-soft: #fff7ed;
+  --orange-border: #fdba74;
+  --text-main: #292524;
+  --text-muted: #57534e;
+}
+
+body {
+  color: var(--text-main);
+  background-color: #fffdfb;
+  line-height: 1.8;
+  font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+}
+
+h1 {
+  color: var(--orange-dark);
+  border-bottom: 3px dashed var(--orange-main);
+  padding-bottom: 0.3em;
+}
+
+h2 {
+  color: var(--orange-main);
+  border-bottom: 2px dashed var(--orange-border);
+  padding-bottom: 0.2em;
+  margin-top: 2rem;
+}
+
+a {
+  color: var(--orange-dark);
+}
+
+a:hover {
+  color: var(--orange-main);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px 12px;
+  border: 1px solid var(--orange-border);
+  word-break: break-word;
+}
+
+th {
+  background-color: var(--orange-main);
+  color: #ffffff;
+  text-align: left;
+  width: 30%;
+}
+
+td {
+  background-color: var(--orange-soft);
+}
